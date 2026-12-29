@@ -1,0 +1,11 @@
+build/
+*.o
+*.so
+*.a
+v4l2_dmabuf_demo
+*.mp4
+*.avi
+*.mkv
+.vscode/
+.idea/
+*.swp
